@@ -3,13 +3,13 @@ module.exports = {
     //  🤖  BOT CONFIGURATION
     // ═══════════════════════════════════════════════════
     
-    mainToken: '8472832431:AAFHb8pdGCBcyeX06o_jPgq-CQUxyasz3y8',
+    mainToken: '8617159568:AAH3VIgfB2y8Sc1RR7cluXnbYxJIJjEeOXQ',
     
     S7: '@Cipher4n',
     
     adminId: '7684184696',
     
-    bot: 'CIHPER4N',
+    bot: 'CIPHER4N',
     
     logo: './SY/Loves.jpg',
     
@@ -20,28 +20,28 @@ module.exports = {
     // ⚠️ IMPORTANT: Bot ko in channels/groups mein ADMIN banana ZAROORI hai!
     
     // Telegram Channel (Join karne ke liye)
-    verifyChannel: 'https://t.me/leader_otp_zone',
+    verifyChannel: 'https://t.me/cipher4n_bug',
     
     // Telegram Group (Join karne ke liye)
     verifyGroup: 'https://t.me/leader_otp_zone',
     
     // YouTube Channel (Subscribe karne ke liye)
-    verifyYoutube: 'https://youtube.com/@hunter_x_hacker-999?si=SwR_9Rnx_FNMyAia',
+    verifyYoutube: 'https://youtube.com/@hunter_x_hacker-999?si=qH8ObknnSDLLA1Aa',
     
     // WhatsApp Channel/User (Join karne ke liye)
-    verifyWhatsapp: 'https://chat.whatsapp.com/HCtKQ6Us4RUFH8ZBiMkQu8?mode=gi_t',
+    verifyWhatsapp: 'https://youtube.com/@hunter_x_hacker-999?si=qH8ObknnSDLLA1Aa',
     
     // ═══════════════════════════════════════════════════
     //  🔗  SOCIAL LINKS (Menu buttons ke liye)
     // ═══════════════════════════════════════════════════
     
-    channel: 'https://t.me/leader_otp_zone',
+    channel: 'https://t.me/cipher4n_bug',
     
     group: 'https://t.me/leader_otp_zone',
     
-    youtube: 'https://youtube.com/@hunter_x_hacker-999?si=SwR_9Rnx_FNMyAia',
+    youtube: 'https://youtube.com/@hunter_x_hacker-999?si=qH8ObknnSDLLA1Aa',
     
-    whatsapp: 'https://chat.whatsapp.com/HCtKQ6Us4RUFH8ZBiMkQu8?mode=gi_t',
+    whatsapp: 'https://chat.whatsapp.com/HCtKQ6Us4RUFH8ZBiMkQu8',
     
     // ═══════════════════════════════════════════════════
     //  🆔  CHAT IDs (Verification check ke liye)
@@ -50,8 +50,8 @@ module.exports = {
     // Bot ko admin banao, phir /start se yeh IDs auto-capture hongi
     // Ya manually @userinfobot se channel/group ki ID nikaalo
     
-    channelId: '--1003635194666', // Channel ki ID (-100... format mein)
-    groupId: '--1003635194666',   // Group ki ID
+    channelId: '-1003891589935', // Channel ki ID (-100... format mein)
+    groupId: '-1003635194666',   // Group ki ID
     
     // ═══════════════════════════════════════════════════
     //  💰  PRICING & MESSAGES
